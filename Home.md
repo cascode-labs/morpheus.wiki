@@ -1,0 +1,2 @@
+Welcome to the morpheus wiki!
+Morpheus, a skill and python based testbench tool, allows companies and universities to automate the process of testing similar top level parts. This is helpful for standardization or quicker grading.
